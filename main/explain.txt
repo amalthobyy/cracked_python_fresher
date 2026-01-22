@@ -1,0 +1,75 @@
+1. Integer (int)
+Characteristics:
+Whole numbers, positive or negative, without decimals.
+No limit on size, can grow as large as the memory allows.
+Special Features:
+Used for counting, indexing, and performing arithmetic operations.
+
+
+2. Float (float)
+Characteristics:
+Numbers with decimal points.
+Can represent a wide range of values with floating-point precision.
+Special Features:
+Used for scientific calculations, measurements, and precise financial calculations.
+
+
+
+3. String (str)
+Characteristics:
+Sequence of characters enclosed in quotes (single, double, or triple).
+Immutable, meaning they cannot be changed after creation.
+Special Features:
+Used for text manipulation, storing messages, and user input.
+Supports various methods for formatting, concatenation, and slicing.
+
+
+4. Boolean (bool)
+Characteristics:
+Represents one of two values: True or False.
+Special Features:
+Used for conditional statements and logical operations.
+
+
+5. List (list)
+Characteristics:
+Ordered collection of items, which can be of different types.
+Mutable, meaning items can be added, removed, or changed.
+Special Features:
+Supports indexing, slicing, and various list methods for manipulation.
+Dynamic in size.
+
+
+6. Tuple (tuple)
+Characteristics:
+Ordered collection of items, similar to lists.
+Immutable, meaning they cannot be changed after creation.
+Special Features:
+Used for fixed collections of items, such as coordinates or fixed pairs.
+Supports indexing and slicing but not modification.
+
+
+7. Dictionary (dict)
+Characteristics:
+Collection of key-value pairs.
+Keys must be unique and immutable (e.g., strings, numbers, tuples).
+Values can be of any type and can be duplicated.
+Special Features:
+Efficient for lookups, insertions, and deletions.
+Used for mapping relationships, such as storing user data or configuration settings.
+
+
+8. Set (set)
+Characteristics:
+Unordered collection of unique items.
+Mutable, but elements must be immutable (e.g., numbers, strings).
+Special Features:
+Used for membership testing, removing duplicates, and mathematical operations like union and intersection.
+
+
+9. NoneType (NoneType)
+Characteristics:
+Represents the absence of a value.
+Only one value of this type: None.
+Special Features:
+Used for default values, placeholder values, and checking for the absence of data.
